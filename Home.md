@@ -2,3 +2,6 @@ I am building an marine chartplotter for my 1996 Tiara 3100 Open. The current pl
 
 GPS
 install gpsd, then run gpsmon
+
+Analog Engine Data
+https://github.com/SignalK/SensESP
