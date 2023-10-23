@@ -1,3 +1,6 @@
+
+<img width="1655" alt="Screenshot 2023-10-23 at 5 19 09 PM" src="https://github.com/cpelon/marine-plotter/assets/1221883/3f40dc5b-0de9-4f01-82c0-fc39608e879d">
+
 I am building an marine chartplotter for my 1996 Tiara 3100 Open. The current plan is to use a Raspberry Pi 4 with [OpenCPN](https://github.com/OpenCPN/OpenCPN), [SignalK](https://github.com/SignalK), Maiana AIS, and other open source marine chartplotter software. 
 
 GPS
