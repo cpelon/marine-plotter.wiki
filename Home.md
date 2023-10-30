@@ -3,6 +3,12 @@
 
 I am building an marine chartplotter for my 1996 Tiara 3100 Open. The current plan is to use a Raspberry Pi 4 with [OpenCPN](https://github.com/OpenCPN/OpenCPN), [SignalK](https://github.com/SignalK), Maiana AIS, and other open source marine chartplotter software. 
 
+OpenCPN
+https://opencpn.org/wiki/dokuwiki/doku.php?id=opencpn:developer_manual:developer_guide:compiling_linux
+sudo apt-get install python3-launchpadlib
+sudo add-apt-repository ppa:wxformbuilder/wxwidgets
+git clone https://github.com/OpenCPN/OpenCPN.git
+
 GPS
 install gpsd, then run gpsmon
 
