@@ -5,6 +5,7 @@ I am building an marine chartplotter for my 1996 Tiara 3100 Open. The current pl
 
 OpenCPN
 https://opencpn.org/wiki/dokuwiki/doku.php?id=opencpn:developer_manual:developer_guide:compiling_linux
+sudo apt install libglew-dev
 sudo apt-get install python3-launchpadlib
 sudo add-apt-repository ppa:wxformbuilder/wxwidgets
 git clone https://github.com/OpenCPN/OpenCPN.git
