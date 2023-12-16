@@ -13,5 +13,8 @@ git clone https://github.com/OpenCPN/OpenCPN.git
 GPS
 install gpsd, then run gpsmon
 
+PICAN Hat
+https://seabits.com/set-up-signal-k-and-grafana-on-raspberry-pi-with-pican-m-nmea-2000-board/
+
 Analog Engine Data
 https://github.com/SignalK/SensESP
